@@ -1,0 +1,10 @@
+1.What is linear regression? In which situation we can use it.
+2.ridge,lasso,elasticNet regression?In which situation we can use it.
+3.what is relationship between Hyperparameter and Slope.
+4.Why we use cross validation!
+5.Types of cross validation.Where to use this all.
+  1) Leave one out CV(LooCV)
+  2) Leave P out CV
+  3) K Fold CV
+  4) Startified K-FOLD CV	
+  5) Time Series CV

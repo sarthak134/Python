@@ -1,0 +1,3 @@
+1.Divide the feature based on independent and dependent features
+2.Train and Test Split
+3.Standardize the dataset
